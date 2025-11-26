@@ -11,7 +11,7 @@ import SwiftUI
 struct tourismAccessibleApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+           WhoReYouView()
         }
     }
 }
